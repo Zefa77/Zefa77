@@ -1,4 +1,4 @@
-### Hey, I'm Eth 👋
+### Hey, I'm Gretzky 👋
 
 I build fast, local-first developer tools, terminal apps, and privacy-focused web utilities in **TypeScript** and **Node.js** — zero cloud lock-in, zero telemetry, $0 to run.
 
