@@ -1,6 +1,6 @@
 ### Hey, I'm Eth 👋
 
-I build fast, local-first developer tools, terminal apps, and privacy-focused web utilities in **TypeScript** and **Node.js** — zero cloud lock-in, zero telemetry, \$0 to run.
+I build fast, local-first developer tools, terminal apps, and privacy-focused web utilities in **TypeScript** and **Node.js** — zero cloud lock-in, zero telemetry, $0 to run.
 
 ---
 
@@ -10,7 +10,7 @@ I build fast, local-first developer tools, terminal apps, and privacy-focused we
 **[Live Site](https://zefa77.github.io/foxback/)** · **[Quickstart](https://zefa77.github.io/foxback/quickstart.html)** · **[Source Code](https://github.com/Zefa77/foxback)**
 
 <p align="center">
-  <a href="https://github.com/Zefa77/foxback">
+  <a href="https://zefa77.github.io/foxback/">
     <img src="https://raw.githubusercontent.com/Zefa77/foxback/main/assets/preview-terminal.svg" alt="Foxback Terminal Telemetry Cockpit" width="100%" />
   </a>
 </p>
@@ -21,21 +21,21 @@ I build fast, local-first developer tools, terminal apps, and privacy-focused we
 
 ---
 
-#### 🛰️ [Footprint](https://github.com/Zefa77/footprint) — *Local-first OSINT & public digital footprint auditor*
-**[Source Code](https://github.com/Zefa77/footprint)**
+#### 👻 [Ghostcheck](https://github.com/Zefa77/ghostcheck) — *Local-first OSINT & public digital footprint auditor*
+**[Live Preview](https://zefa77.github.io/ghostcheck/)** · **[Source Code](https://github.com/Zefa77/ghostcheck)**
 
 <p align="center">
-  <a href="https://github.com/Zefa77/footprint">
-    <img src="https://raw.githubusercontent.com/Zefa77/footprint/main/assets/home.jpg" alt="Footprint orbital UI for local OSINT digital footprint checks" width="49%" />
+  <a href="https://zefa77.github.io/ghostcheck/">
+    <img src="https://raw.githubusercontent.com/Zefa77/ghostcheck/main/assets/ghostcheck-hero.png" alt="Ghostcheck orbital landing UI" width="49%" />
   </a>
-  <a href="https://github.com/Zefa77/footprint">
-    <img src="https://raw.githubusercontent.com/Zefa77/footprint/main/assets/graph.jpg" alt="Footprint interactive connection graph and search map" width="49%" />
+  <a href="https://zefa77.github.io/ghostcheck/">
+    <img src="https://raw.githubusercontent.com/Zefa77/ghostcheck/main/assets/ghostcheck-scan.png" alt="Ghostcheck live streaming username scan and confirmed profile cards" width="49%" />
   </a>
 </p>
 
 - **100% local & privacy-first:** Runs on `127.0.0.1` with zero search history, no database, and no analytics — built as a safe alternative to sketchy third-party lookup sites.
-- **Live streaming lookups:** Audits public username, email, GitHub, Gravatar, OpenPGP, and domain breach exposure across hundreds of sources with an interactive Three.js orbital UI and connection graph.
-- **Evidence-first & tested:** Direct source links, explicit unverified-ownership disclaimers, offline sample mode, JSON/PDF export, and **31 passing tests**.
+- **Live streaming 550+ site scan:** Audits public usernames, emails, GitHub, Gravatar, OpenPGP, local `.mbox` exports, and domain breach catalogs with a Three.js orbital UI and live site-check dot matrix.
+- **Evidence-first & tested:** Direct source links, offline sample mode, JSON/PDF export, and **31 passing tests**.
 
 ---
 
