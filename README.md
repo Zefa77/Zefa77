@@ -1,10 +1,10 @@
 ### Hey, I'm Eth 👋
 
-I build fast, local-first developer tools and terminal apps in **TypeScript** and **Node.js** — focused on making AI coding workflows more reliable, transparent, and zero-cost to run.
+I build fast, local-first developer tools, terminal apps, and privacy-focused web utilities in **TypeScript** and **Node.js** — zero cloud lock-in, zero telemetry, \$0 to run.
 
 ---
 
-### Featured Project
+### Featured Projects
 
 #### 🦊 [Foxback](https://github.com/Zefa77/foxback) — *The terminal smoke detector for AI coding agents*
 **[Live Site](https://zefa77.github.io/foxback/)** · **[Quickstart](https://zefa77.github.io/foxback/quickstart.html)** · **[Source Code](https://github.com/Zefa77/foxback)**
@@ -15,11 +15,29 @@ I build fast, local-first developer tools and terminal apps in **TypeScript** an
   </a>
 </p>
 
-- **Zero-config local monitoring:** Auto-discovers session logs for Claude Code, Codex CLI, Cursor, Gemini CLI, and Antigravity — 100% local, zero telemetry, read-only.
-- **High-signal meltdown detection:** Catches retry loops, thinking spirals, risky shortcuts (`test.skip`, `--no-verify`, `git reset --hard`), context thrash, token spikes, and mass deletions without crying wolf.
-- **Instant recovery:** Built-in terminal cockpit, step-by-step inspector, 1-key Rescue Prompts & Fresh Handoffs, automatic secret scrubbing, and 56 unit tests.
+- **Zero-config local monitoring:** Auto-discovers local logs for Claude Code, Codex CLI, Cursor, Gemini CLI, and Antigravity — 100% local, read-only, zero hooks.
+- **High-signal meltdown detection:** Catches retry loops, thinking spirals, risky shortcuts, context thrash, token spikes, and mass deletions without false alarms.
+- **Instant recovery:** Terminal cockpit, step-by-step inspector, 1-key Rescue Prompts & Fresh Handoffs, secret scrubbing, and **56 passing tests**.
+
+---
+
+#### 🛰️ [Footprint](https://github.com/Zefa77/footprint) — *Local-first OSINT & public digital footprint auditor*
+**[Source Code](https://github.com/Zefa77/footprint)**
+
+<p align="center">
+  <a href="https://github.com/Zefa77/footprint">
+    <img src="https://raw.githubusercontent.com/Zefa77/footprint/main/assets/home.jpg" alt="Footprint orbital UI for local OSINT digital footprint checks" width="49%" />
+  </a>
+  <a href="https://github.com/Zefa77/footprint">
+    <img src="https://raw.githubusercontent.com/Zefa77/footprint/main/assets/graph.jpg" alt="Footprint interactive connection graph and search map" width="49%" />
+  </a>
+</p>
+
+- **100% local & privacy-first:** Runs on `127.0.0.1` with zero search history, no database, and no analytics — built as a safe alternative to sketchy third-party lookup sites.
+- **Live streaming lookups:** Audits public username, email, GitHub, Gravatar, OpenPGP, and domain breach exposure across hundreds of sources with an interactive Three.js orbital UI and connection graph.
+- **Evidence-first & tested:** Direct source links, explicit unverified-ownership disclaimers, offline sample mode, JSON/PDF export, and **31 passing tests**.
 
 ---
 
 ### Stack & Interests
-`TypeScript` · `Node.js` · `CLI & Terminal UIs` · `AI Agent Tooling` · `HTML / CSS / JS` · `Vitest`
+`TypeScript` · `Node.js` · `Three.js` · `CLI & Terminal UIs` · `AI Agent Tooling` · `Privacy / OSINT` · `HTML / CSS / JS` · `Vitest`
