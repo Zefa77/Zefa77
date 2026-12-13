@@ -29,7 +29,7 @@ I build fast, local-first developer tools, terminal apps, and privacy-focused we
     <img src="https://raw.githubusercontent.com/Zefa77/ghostcheck/main/assets/ghostcheck-hero.png" alt="Ghostcheck orbital landing UI" width="49%" />
   </a>
   <a href="https://zefa77.github.io/ghostcheck/">
-    <img src="https://raw.githubusercontent.com/Zefa77/ghostcheck/main/assets/ghostcheck-scan.png" alt="Ghostcheck live streaming username scan and confirmed profile cards" width="49%" />
+    <img src="https://raw.githubusercontent.com/Zefa77/ghostcheck/main/assets/ghostcheck-scan-v2.png" alt="Ghostcheck live streaming username scan and confirmed profile cards" width="49%" />
   </a>
 </p>
 
