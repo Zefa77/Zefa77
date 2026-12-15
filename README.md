@@ -1,13 +1,13 @@
-### Hey, I'm Gretzky 👋
+# Gretzky
 
-I build fast, local-first developer tools, terminal apps, and privacy-focused web utilities in **TypeScript** and **Node.js** — zero cloud lock-in, zero telemetry, $0 to run.
+Building local-first developer tools, terminal UIs, and privacy software in **TypeScript** and **Node.js**. Everything runs locally—no cloud dependencies, no telemetry, $0 to run.
 
 ---
 
-### Featured Projects
+## Selected Work
 
-#### 🦊 [Foxback](https://github.com/Zefa77/foxback) — *The terminal smoke detector for AI coding agents*
-**[Live Site](https://zefa77.github.io/foxback/)** · **[Quickstart](https://zefa77.github.io/foxback/quickstart.html)** · **[Source Code](https://github.com/Zefa77/foxback)**
+### [Foxback](https://github.com/Zefa77/foxback) — Terminal smoke detector for AI coding agents
+[Live Site](https://zefa77.github.io/foxback/) · [Quickstart](https://zefa77.github.io/foxback/quickstart.html) · [Source](https://github.com/Zefa77/foxback) · `TypeScript` `Node.js` `TUI` `56 tests`
 
 <p align="center">
   <a href="https://zefa77.github.io/foxback/">
@@ -15,14 +15,15 @@ I build fast, local-first developer tools, terminal apps, and privacy-focused we
   </a>
 </p>
 
-- **Zero-config local monitoring:** Auto-discovers local logs for Claude Code, Codex CLI, Cursor, Gemini CLI, and Antigravity — 100% local, read-only, zero hooks.
-- **High-signal meltdown detection:** Catches retry loops, thinking spirals, risky shortcuts, context thrash, token spikes, and mass deletions without false alarms.
-- **Instant recovery:** Terminal cockpit, step-by-step inspector, 1-key Rescue Prompts & Fresh Handoffs, secret scrubbing, and **56 passing tests**.
+Watches local session logs from Claude Code, Codex CLI, Cursor, Gemini CLI, and Antigravity in real time—read-only, zero hooks, zero config.
+
+- Detects retry loops, reasoning spirals, context thrash, token spikes, and mass file deletions before an agent burns your session.
+- Includes a live terminal cockpit, step-by-step trace inspector, one-key rescue/handoff prompts, and automatic secret scrubbing.
 
 ---
 
-#### 👻 [Ghostcheck](https://github.com/Zefa77/ghostcheck) — *Local-first OSINT & public digital footprint auditor*
-**[Live Preview](https://zefa77.github.io/ghostcheck/)** · **[Source Code](https://github.com/Zefa77/ghostcheck)**
+### [Ghostcheck](https://github.com/Zefa77/ghostcheck) — Local-first OSINT & digital footprint auditor
+[Live Preview](https://zefa77.github.io/ghostcheck/) · [Source](https://github.com/Zefa77/ghostcheck) · `Node.js` `TypeScript` `Three.js` `31 tests`
 
 <p align="center">
   <a href="https://zefa77.github.io/ghostcheck/">
@@ -33,11 +34,13 @@ I build fast, local-first developer tools, terminal apps, and privacy-focused we
   </a>
 </p>
 
-- **100% local & privacy-first:** Runs on `127.0.0.1` with zero search history, no database, and no analytics — built as a safe alternative to sketchy third-party lookup sites.
-- **Live streaming 550+ site scan:** Audits public usernames, emails, GitHub, Gravatar, OpenPGP, local `.mbox` exports, and domain breach catalogs with a Three.js orbital UI and live site-check dot matrix.
-- **Evidence-first & tested:** Direct source links, offline sample mode, JSON/PDF export, and **31 passing tests**.
+Audits your public digital footprint across 550+ sites from `127.0.0.1` with no database, no search history, and no third-party tracking.
+
+- Streams live checks across usernames, emails, GitHub, Gravatar, OpenPGP, local `.mbox` archives, and breach catalogs into a Three.js orbital UI.
+- Built around direct source links, an offline sample mode, and clean JSON/PDF exports.
 
 ---
 
-### Stack & Interests
-`TypeScript` · `Node.js` · `Three.js` · `CLI & Terminal UIs` · `AI Agent Tooling` · `Privacy / OSINT` · `HTML / CSS / JS` · `Vitest`
+## Stack
+
+`TypeScript` · `Node.js` · `Three.js` · `Vitest` · `CLI / TUI` · `AI Agent Tooling` · `Privacy & OSINT`
