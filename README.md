@@ -22,6 +22,22 @@ Watches local session logs from Claude Code, Codex CLI, Cursor, Gemini CLI, and 
 
 ---
 
+### [Lynxpace](https://github.com/Zefa77/lynxpace) — Local neural flight tracker & ETA speedometer for AI coding agents
+[Live Site](https://zefa77.github.io/lynxpace/) · [Quickstart](https://zefa77.github.io/lynxpace/quickstart.html) · [Source](https://github.com/Zefa77/lynxpace) · `TypeScript` `Node.js` `RWKV-7` `TUI`
+
+<p align="center">
+  <a href="https://zefa77.github.io/lynxpace/">
+    <img src="https://raw.githubusercontent.com/Zefa77/lynxpace/main/assets/preview-terminal.svg" alt="Lynxpace Snow Country Terminal HUD powered by LinkHorizon-1" width="100%" />
+  </a>
+</p>
+
+Pairs read-only local agent log watchers with **LinkHorizon-1**, a custom local RWKV-7 neural horizon engine—giving you live ETAs, `[low, high]` ranges, remaining tokens/steps, cost estimates, and scope-spike alerts.
+
+- Predicts remaining work decoupled from API latency swings using `O(1)` recurrent state prefix caching—zero cloud API keys.
+- Ships with a Snow Country terminal HUD, an Arctic Ice web dashboard, pause-aware phase breakdowns, and local `node:sqlite` history.
+
+---
+
 ### [Ghostcheck](https://github.com/Zefa77/ghostcheck) — Local-first OSINT & digital footprint auditor
 [Live Preview](https://zefa77.github.io/ghostcheck/) · [Source](https://github.com/Zefa77/ghostcheck) · `Node.js` `TypeScript` `Three.js` `31 tests`
 
@@ -43,4 +59,4 @@ Audits your public digital footprint across 550+ sites from `127.0.0.1` with no 
 
 ## Stack
 
-`TypeScript` · `Node.js` · `Three.js` · `Vitest` · `CLI / TUI` · `AI Agent Tooling` · `Privacy & OSINT`
+`TypeScript` · `Node.js` · `RWKV-7` · `Three.js` · `Vitest` · `CLI / TUI` · `AI Agent Tooling` · `Privacy & OSINT`
