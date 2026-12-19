@@ -10,7 +10,7 @@ Two companion local tools that watch the same 5 coding agent logs read-only (Cla
 
 | Tool | Job | Quick Try |
 | :--- | :--- | :--- |
-| [**Foxback**](https://github.com/Zefa77/foxback) | Catches retry loops, thinking spirals, token spikes & risky edits | `npx foxback` |
+| [**Foxback**](https://github.com/Zefa77/foxback) | Catches retry loops, thinking spirals, token spikes & risky edits | `npx foxback-cli` |
 | [**Lynxpace**](https://github.com/Zefa77/lynxpace) | Predicts remaining tokens, tool steps, seconds & cost (`lynxhorizon-1`) | `npx lynxpace --demo` |
 
 ### [Foxback](https://github.com/Zefa77/foxback) — Terminal smoke detector for AI coding agents
