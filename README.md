@@ -34,7 +34,7 @@ Watches local session logs from Claude Code, Codex CLI, Cursor, Gemini CLI, and 
 
 <p align="center">
   <a href="https://zefa77.github.io/lynxpace/">
-    <img src="https://raw.githubusercontent.com/Zefa77/lynxpace/main/assets/og-card.png" alt="Lynxpace — Live ETA & Flight Tracker for AI Coding Agents" width="100%" />
+    <img src="https://raw.githubusercontent.com/Zefa77/lynxpace/main/assets/preview-dashboard.png" alt="Lynxpace — Live Arctic Ice Web Dashboard for AI Coding Agents" width="100%" />
   </a>
 </p>
 
