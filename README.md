@@ -2,6 +2,8 @@
 
 Building local-first developer tools, terminal UIs, and privacy software in **TypeScript** and **Node.js**. Everything runs locally—no cloud dependencies, no telemetry, $0 to run.
 
+[**Interactive 3D Portfolio**](https://zefa77.github.io/portfolio/) · [Portfolio Source](https://github.com/Zefa77/portfolio)
+
 ---
 
 ## AI Coding Agent Suite
