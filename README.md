@@ -2,7 +2,7 @@
 
 Building local-first developer tools, terminal UIs, and privacy software in **TypeScript** and **Node.js**. Everything runs locally—no cloud dependencies, no telemetry, $0 to run.
 
-[**Interactive 3D Portfolio**](https://zefa77.github.io/portfolio/) · [Portfolio Source](https://github.com/Zefa77/portfolio)
+[**Interactive Portfolio**](https://zefa77.github.io/portfolio/) *(3D wavy intro · Foxback, Lynxpace, Ghostcheck & Vocab AI deep dive · live telemetry & Qwen3.5-0.8B training graphs)* · [Portfolio Source](https://github.com/Zefa77/portfolio)
 
 ---
 
